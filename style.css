@@ -1,0 +1,69 @@
+@font-face {
+    font-family: 'Poppins';
+    src:url('FONT/Poppins-Regular.ttf')
+    format('truetype');
+    font-weight: 400;}
+/*@font-face {
+    font-family:'Poppins';
+    src: url('FONT/Poppins-Bold.ttf')
+    format('truetype');
+
+}*/
+@font-face {
+    font-family: 'Poppins';
+    src: url('FONT/Poppins-Light.ttf')
+    format('truectype');
+    font-weight: 700;
+}
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family:'Poppins';
+}
+.bl{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    position: relative;
+    top: 50px;
+    font-size: 50px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    margin-left: 35%;
+    margin-right: 35%;
+    margin-top: 2%;
+    
+    
+   
+}
+p{
+
+}
+.p1{
+background-color: black;
+color: white;
+
+}
+.p2{
+    background-color: rgb(104, 161, 196);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    height: 60px;
+    overflow: hidden;
+    
+}
+.blog{
+    margin-top:20px ;
+    border-radius: 10px;
+    
+}
+p a{
+    color: rgb(70, 70, 109);
+    text-decoration: none;
+}
